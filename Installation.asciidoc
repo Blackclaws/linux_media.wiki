@@ -7,7 +7,7 @@ http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_D
 
 `~ $ cd media_build`
 
-`~/media_build $ git clone --depth=1 git@github.com:ljalves/linux_media.git -b cx24117 ./media`
+`~/media_build $ git clone --depth=1 https://github.com/ljalves/linux_media.git -b cx24117 ./media`
 
 `~/media_build $ cd linux`
 
