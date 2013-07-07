@@ -24,7 +24,7 @@ http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_D
 
 *Installing*
 
-`~/media_build/media $ sudo make -C ../ install`
+`~/media_build/media $ sudo make install`
 
 (reboot)
 
