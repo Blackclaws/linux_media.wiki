@@ -4,7 +4,7 @@
 
 `~ $ cd media_build`
 
-`~/media_build $ git clone git@github.com:ljalves/linux_media.git -b cx24117 ./media`
+`~/media_build $ git clone --depth=1 git@github.com:ljalves/linux_media.git -b cx24117 ./media`
 
 `~/media_build $ cd media`
 
