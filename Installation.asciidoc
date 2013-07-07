@@ -1,5 +1,8 @@
 *Building*
 
+Please refer to LinuxTV wiki page for more info about the build process:
+http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers[LinuxTV Wiki]
+
 `~ $ git clone git://linuxtv.org/media_build.git`
 
 `~ $ cd media_build`
@@ -21,4 +24,3 @@ After rebooting, if you find module load errors like "module has wrong symbol ve
 
 The best approach is to identify, find and remove them manually.
 `$ find /lib/modules/`uname -r`/ -name "<problematic_module>"`
-
