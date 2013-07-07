@@ -10,4 +10,5 @@ And place it in the right place, usually in /lib/firmware or /usr/lib/hotplug/fi
 
 
 You should end up with something like this:
+
 `00bb54e462c84c71c052b1812a1c7190  /lib/firmware/dvb-fe-cx24117.fw`
