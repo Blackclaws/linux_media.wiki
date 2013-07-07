@@ -31,4 +31,5 @@ http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_D
 After rebooting, if you find module load errors like "module has wrong symbol version" means that there still are old modules from your previous media tree installation (usually duplicated modules in two different places).
 
 The best approach is to identify, find and remove them manually.
-`$ find /lib/modules/`uname -r`/ -name "<problematic_module>"`
+
+Ex: `$ find /lib/modules/`uname -r\`/ -name "<problematic_module>"`
