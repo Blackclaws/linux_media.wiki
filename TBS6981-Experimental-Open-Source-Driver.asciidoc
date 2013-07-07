@@ -1,4 +1,4 @@
-How to build:
+*Building*
 
 `~ $ git clone git://linuxtv.org/media_build.git`
 
@@ -11,14 +11,14 @@ How to build:
 `~/media_build/media $ make -C ../v4l/`
 
 
-Installing:
+*Installing*
 
 `~/media_build/media $ sudo make -C ../ install`
 
 (reboot)
 
-After rebooting, if you find module load errors like "module has wrong symbol version" means that there are still old modules from your previous media tree installation.
+After rebooting, if you find module load errors like "module has wrong symbol version" means that there still are old modules from your previous media tree installation (usually duplicated modules in two different places).
 
-The best approach is to find them and remove them manually:
+The best approach is to identify, find and remove them manually.
 `$ find /lib/modules/`uname -r`/ -name "<problematic_module>"`
 
