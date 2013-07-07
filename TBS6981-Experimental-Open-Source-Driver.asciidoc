@@ -1,6 +1,7 @@
 How to build:
 
 `~ $ git clone git://linuxtv.org/media_build.git`
+
 `~ $ cd media_build`
 `~/media_build $ git clone git@github.com:ljalves/linux_media.git -b cx24117 ./media`
 `~/media_build $ cd media`
