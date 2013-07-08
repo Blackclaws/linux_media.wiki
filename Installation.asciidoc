@@ -1,4 +1,4 @@
-*Building*
+*Building the media tree*
 
 Please refer to LinuxTV wiki page for more info about the build process:
 http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers[LinuxTV Wiki]
@@ -33,3 +33,13 @@ After rebooting, if you find module load errors like "module has wrong symbol ve
 The best approach is to identify, find and remove them manually.
 
 Example: `$ find /lib/modules/`uname -r`` `-name "media.ko"`
+
+
+
+
+*Beer*
+
+And a link for those who really insisted in buying me a https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5SMU6YE5XG6JG[beer]!
+
+
+
