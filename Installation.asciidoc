@@ -3,37 +3,42 @@
 Please refer to LinuxTV wiki page for more info about the build process:
 http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers[LinuxTV Wiki]
 
-`~ $ git clone git://linuxtv.org/media_build.git`
 
-`~ $ cd media_build`
-
-`~/media_build $ git clone --depth=1 https://github.com/ljalves/linux_media.git -b cx24117 ./media`
-
-`~/media_build $ cd linux`
-
-`~/media_build/linux $ make tar DIR=~/media_build/media`
-
-`~/media_build/linux $ make untar`
-
-`~/media_build/linux $ cd ..`
-
-`~/media_build $ make distclean`
-
-`~/media_build $ make`
-
+[source,shell]
+----
+~ $ git clone git://linuxtv.org/media_build.git
+~ $ cd media_build
+~/media_build $ git clone --depth=1 https://github.com/ljalves/linux_media.git -b cx24117 ./media
+~/media_build $ cd linux
+~/media_build/linux $ make tar DIR=~/media_build/media
+~/media_build/linux $ make untar
+~/media_build/linux $ cd ..
+~/media_build $ make distclean
+~/media_build $ make
+----
 
 *Installing*
 
-`~/media_build $ sudo make install`
+[source,shell]
+----
+~/media_build $ sudo make install
+----
 
-(reboot)
-
-After rebooting, if you find module load errors like "module has wrong symbol version" means that there still are old modules from your previous media tree installation (usually duplicated modules in two different places).
+*Loading the module (or you can just reboot)*
+[source,shell]
+----
+~/media_build $ sudo make rmmod
+~/media_build $ sudo modprobe cx23885
+----
+If you find module load errors like "module has wrong symbol version" means that there still are old modules from your previous media tree installation (usually duplicated modules in two different places).
 
 The best approach is to identify, find and remove them manually.
 
-Example: `$ find /lib/modules/`uname -r`` `-name "media.ko"`
-
+Example:
+[source,shell]
+----
+$ find /lib/modules/`uname -r` -name "media.ko"
+----
 
 
 
