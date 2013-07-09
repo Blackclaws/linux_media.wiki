@@ -15,7 +15,7 @@ You should end up with something like this:
 
 ## Alternative firmware version
 
-The TBS Windows driver contains a different version of the firmware, but it is not yet known what the differences are.  All Windows version from 2.0.1.3 (December 2011) to 2.0.1.6 contain the same version.  It can be extracted as follows:
+The TBS Windows driver contains a different version of the firmware, but it is not yet known what the differences are.  All versions of the TBS Windows drivers from 2.0.1.3 (December 2011) to 2.0.1.6 contain the same firmware version.  It can be extracted as follows:
 
     wget http://www.tbsdtv.com/download/document/tbs6981/tbs6981-windows-driver_v2.0.1.6.zip
     unzip -cq tbs6981-windows-driver_v2.0.1.6.zip tbs6981_x86/TBS6981.sys | dd bs=1 skip=166120 count=55352 of=dvb-fe-cx24117.fw
