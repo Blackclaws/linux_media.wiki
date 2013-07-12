@@ -54,7 +54,7 @@ $ find /lib/modules/`uname -r` -name "media.ko"
 ~/media_build $ sudo make install
 (now you can reboot or unload/reload modules manually:)
 ~/media_build $ sudo make rmmod
-~/media_build $ modprobe cx23885
+~/media_build $ sudo modprobe cx23885
 ----
 
 
