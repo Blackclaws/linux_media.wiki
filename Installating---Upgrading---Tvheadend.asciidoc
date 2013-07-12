@@ -7,12 +7,9 @@ http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_D
 [source,shell]
 ----
 ~ $ git clone git://linuxtv.org/media_build.git
+~ $ git clone --depth=1 https://github.com/ljalves/linux_media.git -b cx24117 ./media
 ~ $ cd media_build
-~/media_build $ git clone --depth=1 https://github.com/ljalves/linux_media.git -b cx24117 ./media
-~/media_build $ cd linux
-~/media_build/linux $ make tar DIR=~/media_build/media
-~/media_build/linux $ make untar
-~/media_build/linux $ cd ..
+~/media_build $ make dir DIR=../media
 ~/media_build $ make distclean
 ~/media_build $ make
 ----
@@ -40,6 +37,22 @@ Example:
 $ find /lib/modules/`uname -r` -name "media.ko"
 ----
 
+*Upgrading sources and re-installing*
+
+[source,shell]
+----
+~ $ cd media
+~/media $ git remote update
+~/media $ git pull
+~/media $ cd ../media_build
+~/media_build $ make
+~/media_build $ sudo make install
+(now you can reboot or unload/reload modules manually:)
+~/media_build $ sudo make rmmod
+~/media_build $ modprobe cx23885
+----
+
+
 *Tvheadend migration*
 
 If you use Tvheadend you will find that your 6981 now appears as two new adapters, labelled "Conexant CX24117/CX24132".  The old "TurboSight TBS 6981 DVBS/S2 frontend" adapters are still listed in the configuration screens, but won't function.
@@ -60,6 +73,5 @@ One way to fix this is as follows:
 *Beer*
 
 And a link for those who really insisted in buying me a https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5SMU6YE5XG6JG[beer]!
-
 
 
