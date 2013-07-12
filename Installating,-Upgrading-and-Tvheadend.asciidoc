@@ -1,3 +1,8 @@
+*Supported boards*
+
+At the moment the following boards have been tested and are proven to work: *TBS6980*, *TBS6981*
+
+
 *Building the media tree*
 
 Please refer to LinuxTV wiki page for more info about the build process:
