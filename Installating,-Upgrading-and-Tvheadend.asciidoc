@@ -78,6 +78,6 @@ One way to fix this is as follows:
 
 *Donate*
 
-Found it useful? Buy me a beer: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5SMU6YE5XG6JG[Donate]
+Found it useful? Buy me a https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5SMU6YE5XG6JG[beer]
 
 
