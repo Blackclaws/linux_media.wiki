@@ -1,6 +1,6 @@
 **Open Source Drivers for TBS6980, TBS6981, TBS6984 DVB-S/S2 cards**
 
-This drivers are built against the latest media tree.
+These drivers are built against the latest media tree.
 
 [Installing, Upgrading and TVHeadend](https://github.com/ljalves/linux_media/wiki/Installating,-Upgrading-and-Tvheadend)
 
