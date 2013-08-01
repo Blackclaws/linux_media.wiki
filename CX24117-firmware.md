@@ -2,7 +2,7 @@ The CX24117 driver requires the "dvb-fe-cx24117.fw" firmware file.
 
 Please DON'T email me asking for it. Instead get it yourself from the official TBS drivers.
 
-TBS Windows driver contains a different version of the firmware from the Linux version, but it is not yet known what the differences are.  All versions of the TBS Windows drivers from 2.0.1.3 (December 2011) to 2.0.1.6 contain the same firmware version. It can be extracted as follows:
+TBS Windows driver contains a different version of the firmware from the Linux drivers, but it is not yet known what the differences are.  All versions of the TBS Windows drivers from 2.0.1.3 (December 2011) to 2.0.1.6 contain the same firmware version. It can be extracted as follows:
 
     wget http://www.tbsdtv.com/download/document/tbs6981/tbs6981-windows-driver_v2.0.1.6.zip
     unzip -p tbs6981-windows-driver_v2.0.1.6.zip tbs6981_x86/TBS6981.sys | dd bs=1 skip=166120 count=55352 of=dvb-fe-cx24117.fw
