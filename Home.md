@@ -1,4 +1,4 @@
-**Open Source Drivers for the TBS6980, TBS6981, TBS6984**
+**Open Source Drivers for TBS6980, TBS6981, TBS6984 DVB-S/S2 cards**
 
 This drivers are built against the latest media tree.
 
