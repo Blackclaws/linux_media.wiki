@@ -1,6 +1,6 @@
 *Supported boards*
 
-At the moment the following boards have been tested and are proven to work: *TBS6980*, *TBS6981*
+At the moment the following boards have been tested and are proven to work: *TBS6980*, *TBS6981*, *TBS6984*
 
 
 *Building the media tree*
@@ -8,7 +8,7 @@ At the moment the following boards have been tested and are proven to work: *TBS
 Please refer to LinuxTV wiki page for more info about the build process:
 http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers[LinuxTV Wiki]
 
-
+*TBS6980/6981 - Dual Tuner*
 [source,shell]
 ----
 ~ $ git clone git://linuxtv.org/media_build.git
@@ -18,6 +18,18 @@ http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_D
 ~/media_build $ make distclean
 ~/media_build $ make
 ----
+
+*TBS6984 - Quad Tuner*
+[source,shell]
+----
+~ $ git clone git://linuxtv.org/media_build.git
+~ $ git clone --depth=1 https://github.com/ljalves/linux_media.git -b saa716x ./media
+~ $ cd media_build
+~/media_build $ make dir DIR=../media
+~/media_build $ make distclean
+~/media_build $ make
+----
+
 
 *Installing*
 
