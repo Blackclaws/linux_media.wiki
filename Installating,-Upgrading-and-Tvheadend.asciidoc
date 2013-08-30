@@ -60,6 +60,7 @@ $ find /lib/modules/`uname -r` -name "media.ko"
 ~/media $ git remote update
 ~/media $ git pull
 ~/media $ cd ../media_build
+~/media_build $ git remote update
 ~/media_build $ make
 ~/media_build $ sudo make install
 (now you can reboot or unload/reload modules manually:)
