@@ -3,12 +3,12 @@
 
 **Currently supported cards:**
 <table>
-    <tr> <th>Card</th><th>HW rev</th><th>Status</th> </tr>
-    <tr> <td>TBS6980</td><td>All?</td><td>Supported / in kernel</td> </tr>
-    <tr> <td>TBS6981</td><td>All?</td><td>Supported / in kernel</td> </tr>
-    <tr> <td>TBS6982</td><td>All?</td><td>Work in progress</td> </tr>
-    <tr> <td>TBS6982SE</td><td>All?</td><td>Work in progress</td> </tr>
-    <tr> <td>TBS6984</td><td>r14<br>r20</td><td>Supported<br>Not working</td> </tr>
+    <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>PCIe bridge</th><th>Demod/Tuner</th> </tr>
+    <tr> <td>TBS6980</td><td>All?</td><td>Supported / in kernel</td><td>CX23885</td><td>CX24117</td> </tr>
+    <tr> <td>TBS6981</td><td>All?</td><td>Supported / in kernel</td><td>CX23885</td><td>CX24117</td> </tr>
+    <tr> <td>TBS6982</td><td>All?</td><td>Work in progress</td><td>SAA7160</td><td>TAS2101?</td> </tr>
+    <tr> <td>TBS6982SE</td><td>All?</td><td>Work in progress</td><td>SAA7160ET</td><td>TAS2101</td> </tr>
+    <tr> <td>TBS6984</td><td>r14<br>r20</td><td>Supported<br>Not working</td><td>SAA7160</td><td>2xCX24117</td> </tr>
 </table>
 <br>
 Please refer to LinuxTV wiki page for more info about the build process:
