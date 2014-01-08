@@ -2,11 +2,15 @@
 **Status as of 8 Jan 2014**
 
 **Currently supported cards:**
-- TBS6980/TBS6981: DONE - In kernel
-- TBS6984: HW rev v14 OK - rev v20 NOT working.
-- TBS6982/TBS6982SE: WIP
-
-
+<table>
+    <tr> <th>Card</th><th>HW rev</th><th>Status</th> </tr>
+    <tr> <td>TBS6980</td><td>All?</td><td>Supported / in kernel</td> </tr>
+    <tr> <td>TBS6981</td><td>All?</td><td>Supported / in kernel</td> </tr>
+    <tr> <td>TBS6982</td><td>All?</td><td>Work in progress</td> </tr>
+    <tr> <td>TBS6982SE</td><td>All?</td><td>Work in progress</td> </tr>
+    <tr> <td>TBS6984</td><td>r14<br>r20</td><td>Supported<br>Not working</td> </tr>
+</table>
+<br>
 Please refer to LinuxTV wiki page for more info about the build process:
 [LinuxTV Wiki](http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers)
 
