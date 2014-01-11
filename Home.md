@@ -7,7 +7,7 @@
     <tr> <td>TBS6980</td><td>All?</td><td>Supported / in kernel</td><td>CX23885</td><td>CX24117</td> </tr>
     <tr> <td>TBS6981</td><td>All?</td><td>Supported / in kernel</td><td>CX23885</td><td>CX24117</td> </tr>
     <tr> <td>TBS6982</td><td>All?</td><td>Work in progress</td><td>SAA7160</td><td>TAS2101?</td> </tr>
-    <tr> <td>TBS6982SE</td><td>All?</td><td>Supoported (branch tbs6982se)</td><td>SAA7160ET</td><td>TAS2101</td> </tr>
+    <tr> <td>TBS6982SE</td><td>All?</td><td>Supoported (branch <a href="https://github.com/ljalves/linux_media/tree/tbs6982se">tbs6982se</a>)</td><td>SAA7160ET</td><td>TAS2101</td> </tr>
     <tr> <td>TBS6984</td><td>r14<br>r20</td><td>Supported<br>Not working</td><td>SAA7160</td><td>2xCX24117</td> </tr>
 </table>
 <br>
