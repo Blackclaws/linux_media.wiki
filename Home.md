@@ -9,7 +9,7 @@
     <tr> <td>TBS6980</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117 / CX24132</td> </tr>
     <tr> <td>TBS6981</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117 / CX24132</td> </tr>
     <tr> <td>TBS6982</td><td>All?</td><td>Testing needed</td><td>SAA7160</td><td>2xTAS2101?</td> </tr>
-    <tr> <td>TBS6982SE</td><td>All?</td><td>Working (branch <a href="https://github.com/ljalves/linux_media/tree/latest">latest</a>)</td><td>SAA7160ET</td><td>2xTAS2101 / 2xAV2012</td> </tr>
+    <tr> <td>TBS6982SE</td><td>All?</td><td>Working</td><td>SAA7160ET</td><td>2xTAS2101 / 2xAV2012</td> </tr>
     <tr> <td>TBS6984</td><td>r14<br>r20</td><td>Supported<br>Testing needed</td><td>SAA7160</td><td>2xCX24117 / 2xCX24132</td> </tr>
     <tr> <td>TBS6985</td><td>All?</td><td>Work in progress</td><td>SAA7160</td><td>4xTAS2101 / 4xAV2012?</td> </tr>
 </table>
@@ -22,7 +22,7 @@ In addition to following the above instructions, TBS6980/1 owners will need to p
 ***
 [Installing, Upgrading and TVHeadend](https://github.com/ljalves/linux_media/wiki/Installating,-Upgrading-and-Tvheadend)
 
-[IR receiver](https://github.com/ljalves/linux_media/wiki/IR-receiver)
+[IR receiver for TBS6980/TBS6981](https://github.com/ljalves/linux_media/wiki/IR-receiver)
 ***
 I would provide more open source drivers for the TBS cards, but to do so I need to have the real hardware (mostly to do some i2c sniffing).
 ***
