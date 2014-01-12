@@ -1,14 +1,16 @@
 ###Open Source Drivers for TBS cards
-**Status as of 11 Jan 2014**
+**Status as of 12 Jan 2014**
+
+**Please test the following cards and give feedback: TBS6984, TBS6982**
 
 **Currently supported cards:**
 <table>
     <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>PCIe bridge</th><th>Demod/Tuner</th> </tr>
     <tr> <td>TBS6980</td><td>All?</td><td>Supported / in kernel</td><td>CX23885</td><td>CX24117</td> </tr>
     <tr> <td>TBS6981</td><td>All?</td><td>Supported / in kernel</td><td>CX23885</td><td>CX24117</td> </tr>
-    <tr> <td>TBS6982</td><td>All?</td><td>Work in progress</td><td>SAA7160</td><td>TAS2101?</td> </tr>
-    <tr> <td>TBS6982SE</td><td>All?</td><td>Supoported (branch <a href="https://github.com/ljalves/linux_media/tree/tbs6982se">tbs6982se</a>)</td><td>SAA7160ET</td><td>TAS2101 / AV2012?</td> </tr>
-    <tr> <td>TBS6984</td><td>r14<br>r20</td><td>Supported<br>Not working</td><td>SAA7160</td><td>2xCX24117</td> </tr>
+    <tr> <td>TBS6982</td><td>All?</td><td>Testing needed</td><td>SAA7160</td><td>TAS2101?</td> </tr>
+    <tr> <td>TBS6982SE</td><td>All?</td><td>Supoported (branch <a href="https://github.com/ljalves/linux_media/tree/latest">latest</a>)</td><td>SAA7160ET</td><td>TAS2101 / AV2012?</td> </tr>
+    <tr> <td>TBS6984</td><td>r14<br>r20</td><td>Supported<br>Testing needed</td><td>SAA7160</td><td>2xCX24117</td> </tr>
 </table>
 <br>
 Please refer to LinuxTV wiki page for more info about the build process:
