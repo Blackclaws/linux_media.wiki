@@ -1,13 +1,4 @@
-*Supported boards*
-
-At the moment the following cards are supported: *TBS6980*, *TBS6981*, *TBS6984*
-
-*Building the media tree*
-
-*The TBS6980/1 is now supported by the official linuxtv media_tree.*
-
-Please refer to LinuxTV wiki page for more info about the build process:
-http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers[LinuxTV Wiki]
+*Downloading and building*
 
 [source,shell]
 ----
@@ -28,18 +19,18 @@ http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_D
 
 *Loading the module (or you can just reboot)*
 
-*TBS6980/6981 - Dual Tuner*
+*CX23885 based*
 [source,shell]
 ----
 ~/media_build $ sudo make rmmod
 ~/media_build $ sudo modprobe cx23885
 ----
 
-*TBS6984 - Quad Tuner*
+*SAA716X based*
 [source,shell]
 ----
 ~/media_build $ sudo make rmmod
-~/media_build $ sudo modprobe saa716x_budget
+~/media_build $ sudo modprobe saa716x_budget int_type=1
 ----
 
 
@@ -62,6 +53,7 @@ $ find /lib/modules/`uname -r` -name "media.ko"
 ~/media $ git pull
 ~/media $ cd ../media_build
 ~/media_build $ git remote update
+~/media_build $ git pull
 ~/media_build $ make
 ~/media_build $ sudo make install
 (now you can reboot or unload/reload modules manually:)
