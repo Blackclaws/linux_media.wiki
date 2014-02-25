@@ -8,6 +8,7 @@
 <table>
     <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>PCIe bridge</th><th>Demod/Tuner</th> </tr>
     <tr> <td>TBS6284</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>4xCXD2820r / 4xTDA18212</td> </tr>
+    <tr> <td>TBS6922</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>TAS2101+AV2011 ?</td> </tr>
     <tr> <td>TBS6925</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>STV0900AAC / STB6100</td> </tr>
     <tr> <td>TBS6980</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117 / CX24132</td> </tr>
     <tr> <td>TBS6981</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117 / CX24132</td> </tr>
