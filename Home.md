@@ -1,9 +1,10 @@
 ###Open Source Drivers for TBS cards
-**Status as of 12 Jan 2014**
+**Status as of 25 Feb 2014**
 
-**Please test the following cards and give feedback: TBS6984, TBS6982**
 
 **Currently supported cards:**
+<br>
+**PCIe**
 <table>
     <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>PCIe bridge</th><th>Demod/Tuner</th> </tr>
     <tr> <td>TBS6284</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>4xCXD2820r / 4xTDA18212</td> </tr>
@@ -16,6 +17,25 @@
     <tr> <td>TBS6985</td><td>All?</td><td>Tuning ok but no TS data (missing some init)</td><td>SAA7160</td><td>4xTAS2101 / 4xAV2012?</td> </tr>
 </table>
 <br>
+<br>
+**USB**
+<table>
+    <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>USB bridge</th><th>Demod/Tuner</th> </tr>
+    <tr> <td>TBS Qbox(5910)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
+    <tr> <td>TBS Qbox2(5920)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
+    <tr> <td>TBS QboxS2(5928)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
+    <tr> <td>TBS Qbox2CI(5980)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
+    <tr> <td>TBS 5925</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
+    <tr> <td>TBS 5880</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
+    <tr> <td>TBS 5280</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
+    <tr> <td>TBS 6280</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
+    <tr> <td>TBS 6220</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
+</table>
+
+<br>
+
+
+
 Please refer to LinuxTV wiki page for more info about the build process:
 [LinuxTV Wiki](http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers)
 
