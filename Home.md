@@ -13,7 +13,7 @@
     <tr> <td>TBS6982</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>2xTAS2101?</td> </tr>
     <tr> <td>TBS6982SE</td><td>All?</td><td>Working</td><td>SAA7160ET</td><td>2xTAS2101 / 2xAV2012</td> </tr>
     <tr> <td>TBS6984</td><td>r14<br>r20</td><td>Working<br>Not working - isl6422 doesn't ack i2c</td><td>SAA7160</td><td>2xCX24117 / 2xCX24132</td> </tr>
-    <tr> <td>TBS6985</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>4xTAS2101 / 4xAV2012?</td> </tr>
+    <tr> <td>TBS6985</td><td>All?</td><td>Tuning OK - No data (missing some init)</td><td>SAA7160</td><td>4xTAS2101 / 4xAV2012?</td> </tr>
 </table>
 <br>
 Please refer to LinuxTV wiki page for more info about the build process:
