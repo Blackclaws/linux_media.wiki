@@ -18,7 +18,8 @@
 </table>
 <br>
 <br>
-**USB**
+**USB**<br>
+(thanks to CrazyCat)
 <table>
     <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>USB bridge</th><th>Demod/Tuner</th> </tr>
     <tr> <td>TBS Qbox(5910)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
