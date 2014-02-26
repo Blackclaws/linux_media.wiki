@@ -53,3 +53,4 @@ I would provide more open source drivers for the TBS cards, but to do so I need 
 **Donate**
 
 Found the driver useful? Buy me a [beer](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5SMU6YE5XG6JG).
+(the donation of cards is welcome since it makes sure that the drivers are 100% working and functional)
