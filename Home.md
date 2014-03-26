@@ -1,12 +1,13 @@
 ###Open Source Drivers for TBS cards
-**Status as of 25 Feb 2014**
-
+**Status - 26 Mar 2014**
+[a](b)
 
 **Currently supported cards:**
 <br>
 **PCIe**
 <table>
     <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>PCIe bridge</th><th>Demod/Tuner</th> </tr>
+    <tr> <td>TBS6280</td><td>saa7160 rev03</td><td>[Working](https://github.com/ljalves/linux_media/issues/19)</td><td>SAA7160</td><td>2xCXD2820r / 2xTDA18212</td> </tr>
     <tr> <td>TBS6284</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>4xCXD2820r / 4xTDA18212</td> </tr>
     <tr> <td>TBS6922</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>TAS2101 / AV2011 ?</td> </tr>
     <tr> <td>TBS6925</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>STV0900AAC / STB6100</td> </tr>
@@ -30,7 +31,6 @@
     <tr> <td>TBS 5925</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS 5880</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS 5280</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
-    <tr> <td>TBS 6280</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS 6220</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
 </table>
 
