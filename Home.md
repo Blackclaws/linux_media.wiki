@@ -1,5 +1,7 @@
 ###Open Source Drivers for TBS cards
-**Status - 26 Mar 2014**
+**Status - 25 Jun 2014**
+
+**Please don't open issues requesting to support a specific card. If you really want/need the card included then just donate one because its the only way I can make it work**
 
 
 **Currently supported cards:**
