@@ -12,8 +12,8 @@
     <tr> <td>TBS6280</td><td>saa7160 rev03</td><td><a href="https://github.com/ljalves/linux_media/issues/19">Working</a></td><td>SAA7160</td><td>2xCXD2820r / 2xTDA18212</td> </tr>
     <tr> <td>TBS6281</td><td>saa7160 rev03</td><td><a href="https://github.com/ljalves/linux_media/tree/tbs6281">DVB-T and DVB-C working</a></td><td>SAA7160</td><td>2xSi2168(-A20/-B40) / 2xSi2158</td> </tr>
     <tr> <td>TBS6284</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>4xCXD2820r / 4xTDA18212</td> </tr>
-    <tr> <td>TBS6922</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>TAS2101 / AV2011 ?</td> </tr>
     <tr> <td>TBS6285</td><td>saa7160 rev03</td><td><a href="https://github.com/ljalves/linux_media/tree/tbs6281">In progress</a></td><td>SAA7160</td><td>2xSi2168(-A20/-B40) / 2xSi2158</td> </tr>
+    <tr> <td>TBS6922</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>TAS2101 / AV2011 ?</td> </tr>
     <tr> <td>TBS6925</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>STV0900AAC / STB6100</td> </tr>
     <tr> <td>TBS6980</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117 / CX24132</td> </tr>
     <tr> <td>TBS6981</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117 / CX24132</td> </tr>
