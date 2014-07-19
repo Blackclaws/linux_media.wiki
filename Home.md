@@ -4,6 +4,7 @@
 **Please don't open issues requesting to support a specific card. If you really want/need the card included then just donate one because its the only way I can make it work**
 
 Latest updates:
+- TBS6984 working. Please test (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6985 working. Please test (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6984 working. More testers needed (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6281 working (branch name 'tbs6281' <a href="https://github.com/ljalves/linux_media/tree/tbs6281">Here</a>)
@@ -15,7 +16,7 @@ Latest updates:
     <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>PCIe bridge</th><th>Demod/Tuner</th> </tr>
     <tr> <td>TBS6280</td><td>saa7160 rev03</td><td><a href="https://github.com/ljalves/linux_media/issues/19">Working</a></td><td>SAA7160</td><td>2xCXD2820r / 2xTDA18212</td> </tr>
     <tr> <td>TBS6281</td><td>saa7160 rev03</td><td><a href="https://github.com/ljalves/linux_media/tree/tbs6281">DVB-T and DVB-C working</a></td><td>SAA7160</td><td>2xSi2168(-A20/-B40) / 2xSi2158</td> </tr>
-    <tr> <td>TBS6284</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>4xCXD2820r / 4xTDA18212</td> </tr>
+    <tr> <td>TBS6284</td><td>saa7160 rev02</td><td>Working</td><td>SAA7160</td><td>4xCXD2820r / 4xTDA18212</td> </tr>
     <tr> <td>TBS6285</td><td>saa7160 rev03</td><td><a href="https://github.com/ljalves/linux_media/tree/tbs6281">In progress</a></td><td>SAA7160</td><td>2xSi2168(-A20/-B40) / 2xSi2158</td> </tr>
     <tr> <td>TBS6922</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>TAS2101 / AV2011 ?</td> </tr>
     <tr> <td>TBS6925</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>STV0900AAC / STB6100</td> </tr>
