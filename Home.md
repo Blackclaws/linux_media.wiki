@@ -4,6 +4,7 @@
 **Please don't open issues requesting to support a specific card. If you really want/need the card included then just donate one because its the only way I can make it work**
 
 Latest updates:
+- TBS6985 working. Please test (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6984 working. More testers needed (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6281 working (branch name 'tbs6281' <a href="https://github.com/ljalves/linux_media/tree/tbs6281">Here</a>)
 
@@ -23,7 +24,7 @@ Latest updates:
     <tr> <td>TBS6982</td><td>All?</td><td>Working</td><td>SAA7160</td><td>2xTAS2101</td> </tr>
     <tr> <td>TBS6982SE</td><td>All?</td><td>Working</td><td>SAA7160ET</td><td>2xTAS2101 / 2xAV2012</td> </tr>
     <tr> <td>TBS6984</td><td>r14<br>r20</td><td>Working</td><td>SAA7160</td><td>2xCX24117 / 2xCX24132</td> </tr>
-    <tr> <td>TBS6985</td><td>All?</td><td>Tuning ok but no TS data (missing some init)</td><td>SAA7160</td><td>4xTAS2101 / 4xAV2012?</td> </tr>
+    <tr> <td>TBS6985</td><td>All?</td><td>Working</td><td>SAA7160</td><td>4xTAS2101 / 4xAV2012</td> </tr>
 </table>
 <br>
 <br>
