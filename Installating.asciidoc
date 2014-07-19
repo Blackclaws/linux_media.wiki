@@ -17,7 +17,7 @@
 ~/media_build $ sudo make install
 ----
 
-*Loading the module (or you can just reboot)*
+*Loading the modules (or you can just reboot)*
 
 *CX23885 based*
 [source,shell]
@@ -36,7 +36,13 @@
 
 If you find module load errors like "module has wrong symbol version" means that there still are old modules from your previous media tree installation (usually duplicated modules in two different places).
 
-The best approach is to identify, find and remove them manually.
+The brute-force approach is to simply do:
+[source,shell]
+----
+$ sudo rm -rf /lib/modules/`uname -r`/kernel/drivers/media/*
+----
+
+The other option is to identify, find and remove duplicate modules manually.
 
 Example:
 [source,shell]
@@ -58,25 +64,8 @@ $ find /lib/modules/`uname -r` -name "media.ko"
 ~/media_build $ sudo make install
 (now you can reboot or unload/reload modules manually:)
 ~/media_build $ sudo make rmmod
-~/media_build $ sudo modprobe cx23885
+~/media_build $ sudo modprobe ...
 ----
-
-
-*Tvheadend migration*
-
-If you use Tvheadend you will find that your 6981 now appears as two new adapters, labelled "Conexant CX24117/CX24132".  The old "TurboSight TBS 6981 DVBS/S2 frontend" adapters are still listed in the configuration screens, but won't function.
-
-The easiest way to migrate your configuration is to use the webui in Tvheadend to copy the muxes from the "Turbosight" adapters to the "Conexant" adapters.  Tvheadend will keep the channel mappings and any channel/service configuration you have done.
-
-The only complication is if you are using a diseqc switch.  When copying muxes from the old to new adapters, Tvheadend doesn't present you with any option to select the satconf, so your muxes end up with no satconf on the new adapter.
-
-One way to fix this is as follows:
-
-. Create your satconf configurations for the two new Conexant adapters;
-. Copy all muxes for one satconf to one of your new adapters - they will end up with no satconf.
-. Copy those muxes to your other new adapter - Tvheadend will then let you specify a satconf.
-. Delete the muxes from the first adapter, and then copy back from the second, again specifying a satconf.
-. Repeat steps 2 to 4 for each satconf.
 
 
 
