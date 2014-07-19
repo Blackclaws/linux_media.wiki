@@ -51,9 +51,9 @@ Please refer to LinuxTV wiki page for more info about the build process:
 In addition to following the above instructions, TBS6980/1/4 owners will need to put a copy of the [CX24117 firmware](https://github.com/ljalves/linux_media/wiki/CX24117-firmware) in /lib/firmware/
 
 ***
-[Installing, Upgrading and TVHeadend](https://github.com/ljalves/linux_media/wiki/Installating,-Upgrading-and-Tvheadend)
+[Installing and Upgrading](https://github.com/ljalves/linux_media/wiki/Installating)
 
-[IR receiver for TBS6980/TBS6981](https://github.com/ljalves/linux_media/wiki/IR-receiver)
+[IR receiver](https://github.com/ljalves/linux_media/wiki/IR-receiver)
 ***
 I would provide more open source drivers for the TBS cards, but to do so I need to have the real hardware (mostly to do some i2c sniffing).
 ***
