@@ -1,9 +1,10 @@
 ###Open Source Drivers for TBS cards
-**Status - 19 Jul 2014**
+**Status - 20 Jul 2014**
 
 **Please don't open issues requesting to support a specific card. If you really want/need the card included then just donate one because its the only way I can make it work**
 
 Latest updates:
+- TBS5922 added - untested. Please test (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6284 working. Please test (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6985 working. Please test (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6984 working. More testers needed (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
