@@ -35,6 +35,7 @@ Latest updates:
     <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>USB bridge</th><th>Demod/Tuner</th> </tr>
     <tr> <td>TBS Qbox(5910)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS Qbox2(5920)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
+    <tr> <td>TBS Qbox22(5922)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS QboxS2(5928)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS Qbox2CI(5980)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS 5925</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
