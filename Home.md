@@ -57,7 +57,3 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 ***
 I would provide more open source drivers for the TBS cards, but to do so I need to have the real hardware (mostly to do some i2c sniffing).
 ***
-**Donate**
-
-Found the driver useful? Buy me a [beer](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5SMU6YE5XG6JG).
-(the donation of cards is welcome since it makes sure that the drivers are 100% working and functional)
