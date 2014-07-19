@@ -67,10 +67,3 @@ $ find /lib/modules/`uname -r` -name "media.ko"
 ~/media_build $ sudo modprobe ...
 ----
 
-
-
-*Donate*
-
-Found it useful? Buy me a https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5SMU6YE5XG6JG[beer]
-
-
