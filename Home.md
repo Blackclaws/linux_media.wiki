@@ -1,10 +1,10 @@
 ###Open Source Drivers for TBS cards
-**Status - 20 Jul 2014**
+**Status - 21 Jul 2014**
 
 **Please don't open issues requesting to support a specific card. If you really want/need the card included then just donate one because its the only way I can make it work**
 
 Latest updates:
-- TBS5922 added - untested. Please test (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
+- TBS5922 added (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6284 working. Please test (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6985 working. Please test (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6984 working. More testers needed (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
@@ -36,7 +36,7 @@ Latest updates:
     <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>USB bridge</th><th>Demod/Tuner</th> </tr>
     <tr> <td>TBS Qbox(5910)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS Qbox2(5920)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
-    <tr> <td>TBS Qbox22(5922)</td><td>All</td><td>Added - testing needed</td><td>Cy68013</td><td>TAS2100 / AV2011</td> </tr>
+    <tr> <td>TBS Qbox22(5922)</td><td>All</td><td>Working</td><td>CY7C68013</td><td>TAS2100/AV2011</td> </tr>
     <tr> <td>TBS QboxS2(5928)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS Qbox2CI(5980)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS 5925</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
