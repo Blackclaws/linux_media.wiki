@@ -33,7 +33,7 @@ Latest updates:
 **USB**<br>
 (thanks to CrazyCat)
 <table>
-    <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>USB bridge</th><th>Demod/Tuner</th> </tr>
+    <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>USB bridge</th><th>Demod<br>Tuner</th> </tr>
     <tr> <td>TBS Qbox(5910)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS Qbox2(5920)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS Qbox22(5922)</td><td>All</td><td>Working</td><td>CY7C68013</td><td>TAS2100<br>AV201x</td> </tr>
