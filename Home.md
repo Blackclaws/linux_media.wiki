@@ -4,7 +4,7 @@
 Latest updates:
 - TBS6922 working.
 - TBS6281 working.
-- TBS6285 need testing (test from 'latest' branch <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>)
+- TBS6285 need testing.
 - TBS5922 (TBS Qbox22) working.
 - TBS6284 working.
 - TBS6985 working.
