@@ -4,11 +4,11 @@
 **Please don't open issues requesting to support a specific card. If you really want/need the card included then just donate one because its the only way I can make it work**
 
 Latest updates:
+- TBS6281 working (merged to 'latest' branch <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>)
 - TBS5922 (TBS Qbox22) added (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6284 working. Please test (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6985 working. Please test (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
 - TBS6984 working. More testers needed (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
-- TBS6281 working (branch name 'tbs6281' <a href="https://github.com/ljalves/linux_media/tree/tbs6281">Here</a>)
 
 **Currently supported cards:**
 <br>
