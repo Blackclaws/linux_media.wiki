@@ -1,15 +1,15 @@
 ###Open Source Drivers for TBS cards
 **Status - 22 Jul 2014**
 
-**Please don't open issues requesting to support a specific card. If you really want/need the card included then just donate one because its the only way I can make it work**
-
 Latest updates:
-- TBS6281 working (merged to 'latest' branch <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>)
+- TBS6922 working.
+- TBS6281 working.
 - TBS6285 need testing (test from 'latest' branch <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>)
-- TBS5922 (TBS Qbox22) added (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
-- TBS6284 working. Please test (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
-- TBS6985 working. Please test (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
-- TBS6984 working. More testers needed (branch 'latest' <a href="https://github.com/ljalves/linux_media/tree/latest">Here</a>).
+- TBS5922 (TBS Qbox22) working.
+- TBS6284 working.
+- TBS6985 working.
+- TBS6984 working.
+
 
 **Currently supported cards:**
 <br>
@@ -17,10 +17,10 @@ Latest updates:
 <table>
     <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>PCIe bridge</th><th>Demod<br>Tuner</th> </tr>
     <tr> <td>TBS6280</td><td>saa7160 rev03</td><td><a href="https://github.com/ljalves/linux_media/issues/19">Working</a></td><td>SAA7160</td><td>2xCXD2820r<br>2xTDA18212</td> </tr>
-    <tr> <td>TBS6281</td><td>saa7160 rev03</td><td><a href="https://github.com/ljalves/linux_media/tree/tbs6281">DVB-T and DVB-C working</a></td><td>SAA7160</td><td>2xSi2168-(A20/B40)<br>2xSi2158</td> </tr>
+    <tr> <td>TBS6281</td><td>saa7160 rev03</td><td><a href="https://github.com/ljalves/linux_media/tree/tbs6281">Working</a></td><td>SAA7160</td><td>2xSi2168-(A20/B40)<br>2xSi2158</td> </tr>
     <tr> <td>TBS6284</td><td>saa7160 rev02</td><td>Working</td><td>SAA7160</td><td>4xCXD2820r<br>4xTDA18212</td> </tr>
-    <tr> <td>TBS6285</td><td>saa7160 rev03</td><td><a href="https://github.com/ljalves/linux_media/tree/tbs6281">In progress</a></td><td>SAA7160</td><td>4xSi2168-(A20/B40)<br>4xSi2158</td> </tr>
-    <tr> <td>TBS6922</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>TAS2100<br>AV201x</td> </tr>
+    <tr> <td>TBS6285</td><td>saa7160 rev03</td><td>Need testing</td><td>SAA7160</td><td>4xSi2168-(A20/B40)<br>4xSi2158</td> </tr>
+    <tr> <td>TBS6922</td><td>All?</td><td>Working</td><td>SAA7160</td><td>TAS2100<br>AV201x</td> </tr>
     <tr> <td>TBS6925</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>STV0900AAC<br>STB6100</td> </tr>
     <tr> <td>TBS6980</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117<br>CX24132</td> </tr>
     <tr> <td>TBS6981</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117<br>CX24132</td> </tr>
