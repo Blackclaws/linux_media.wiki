@@ -16,7 +16,7 @@ Latest updates:
 **PCIe**
 <table>
     <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>PCIe bridge</th><th>Demod<br>Tuner</th> </tr>
-    <tr> <td>TBS6280</td><td>saa7160 rev03</td><td><a href="https://github.com/ljalves/linux_media/issues/19">Working</a></td><td>SAA7160</td><td>2xCXD2820r<br>2xTDA18212</td> </tr>
+    <tr> <td>TBS6280</td><td>saa7160 rev03</td><td>Working</td><td>SAA7160</td><td>2xCXD2820r<br>2xTDA18212</td> </tr>
     <tr> <td>TBS6281</td><td>saa7160 rev03</td><td>Working</td><td>SAA7160</td><td>2xSi2168-(A20/B40)<br>2xSi2158</td> </tr>
     <tr> <td>TBS6284</td><td>saa7160 rev02</td><td>Working</td><td>SAA7160</td><td>4xCXD2820r<br>4xTDA18212</td> </tr>
     <tr> <td>TBS6285</td><td>saa7160 rev03</td><td>Need testing</td><td>SAA7160</td><td>4xSi2168-(A20/B40)<br>4xSi2158</td> </tr>
