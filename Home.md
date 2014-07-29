@@ -1,14 +1,12 @@
 ###Open Source Drivers for TBS cards
-**Status - 22 Jul 2014**
+**Status - 29 Jul 2014**
 
 Latest updates:
+- TBS6285 working (saa716x rev2) - report issue if boards with newer rev's exist.
 - TBS6922 working.
 - TBS6281 working.
 - TBS6285 need testing.
 - TBS5922 (TBS Qbox22) working.
-- TBS6284 working.
-- TBS6985 working.
-- TBS6984 working.
 
 
 **Currently supported cards:**
@@ -19,7 +17,7 @@ Latest updates:
     <tr> <td>TBS6280</td><td>saa7160 rev03</td><td>Working</td><td>SAA7160</td><td>2xCXD2820r<br>2xTDA18212</td> </tr>
     <tr> <td>TBS6281</td><td>saa7160 rev03</td><td>Working</td><td>SAA7160</td><td>2xSi2168-(A20/B40)<br>2xSi2158</td> </tr>
     <tr> <td>TBS6284</td><td>saa7160 rev02</td><td>Working</td><td>SAA7160</td><td>4xCXD2820r<br>4xTDA18212</td> </tr>
-    <tr> <td>TBS6285</td><td>saa7160 rev03</td><td>Need testing</td><td>SAA7160</td><td>4xSi2168-(A20/B40)<br>4xSi2158</td> </tr>
+    <tr> <td>TBS6285</td><td>saa7160 rev02</td><td>Working</td><td>SAA7160</td><td>4xSi2168-(A20/B40)<br>4xSi2158</td> </tr>
     <tr> <td>TBS6922</td><td>All?</td><td>Working</td><td>SAA7160</td><td>TAS2100<br>AV201x</td> </tr>
     <tr> <td>TBS6925</td><td>All?</td><td>Added - testing needed</td><td>SAA7160</td><td>STV0900AAC<br>STB6100</td> </tr>
     <tr> <td>TBS6980</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117<br>CX24132</td> </tr>
