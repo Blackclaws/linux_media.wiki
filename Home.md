@@ -1,8 +1,9 @@
 ###Open Source Drivers for TBS cards
-**Status - 26 Aug 2014**
+**Status - 23 Oct 2014**
 
 Latest updates:
-- TBS6925 and TBS5925 reported to be working.
+- The motivation (and donations) to keep updating the media tree and adding new cards is none.
+- I've updated the wiki page do that people can still building the drivers using an older media_build.
 
 
 **Currently supported cards:**
