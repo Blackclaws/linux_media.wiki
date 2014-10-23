@@ -2,12 +2,13 @@
 
 [source,shell]
 ----
-~ $ git clone git://linuxtv.org/media_build.git
-~ $ git clone --depth=1 https://github.com/ljalves/linux_media.git -b latest ./media
-~ $ cd media_build
-~/media_build $ make dir DIR=../media
-~/media_build $ make distclean
-~/media_build $ make
+git clone git://linuxtv.org/media_build.git
+git clone --depth=1 https://github.com/ljalves/linux_media.git -b latest ./media
+cd media_build
+git reset --hard 23dfa5a2b8965d0a9ffd5725b867217ece25909
+make dir DIR=../media
+make distclean
+make
 ----
 
 *Installing*
