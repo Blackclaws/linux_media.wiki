@@ -1,9 +1,14 @@
 ###Open Source Drivers for TBS cards
-**Status - 23 Oct 2014**
+**Status - 07 Nov 2014**
 
 Latest updates:
-- The motivation (and donations) to keep updating the media tree and adding new cards is none.
-- I've updated the wiki page do that people can still building the drivers using an older media_build.
+- In consideration to the very small number (3) of people that keep supporting me on this project, I've merged the latest official media tree. Due to changes that the tda18212 driver suffered, some cards need to be re-tested again (I might have screwed something on the driver conversion). Affected cards:
+ * TBS6284
+ * TBS6280
+ * TBS6220
+ * TBS5880
+
+- The motivation (and donations) to keep updating the media tree and adding new cards is very small.
 
 
 **Currently supported cards:**
