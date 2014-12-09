@@ -1,7 +1,12 @@
 ###Open Source Drivers for TBS cards
-**Status - 07 Nov 2014**
+**Status - 09 Dec 2014**
 
 Latest updates:
+- Updated to the latest official media_tree
+- Updated TBS Qbox2CI(5980) status = Working
+
+***
+
 - In consideration to the very small number (3) of people that keep supporting me on this project, I've merged the latest official media tree. Due to changes that the tda18212 driver suffered, some cards need to be re-tested again (I might have screwed something on the driver conversion). Affected cards:
  * TBS6284
  * TBS6280
@@ -61,4 +66,3 @@ In addition to following the above instructions, TBS6980/1/4 owners will need to
 [IR receiver](https://github.com/ljalves/linux_media/wiki/IR-receiver)
 ***
 I would provide more open source drivers for the TBS cards, but to do so I need to have the real hardware (mostly to do some i2c sniffing).
-***
