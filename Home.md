@@ -39,7 +39,7 @@ Latest updates:
     <tr> <td>TBS Qbox2(5920)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS Qbox22(5922)</td><td>All</td><td>Working</td><td>CY7C68013</td><td>TAS2100<br>AV201x</td> </tr>
     <tr> <td>TBS QboxS2(5928)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
-    <tr> <td>TBS Qbox2CI(5980)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
+    <tr> <td>TBS Qbox2CI(5980)</td><td>All?</td><td>Working</td><td> </td><td> </td> </tr>
     <tr> <td>TBS 5925</td><td>All?</td><td>Working</td><td> </td><td> </td> </tr>
     <tr> <td>TBS 5880</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
     <tr> <td>TBS 5280</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
