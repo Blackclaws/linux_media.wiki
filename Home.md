@@ -1,7 +1,11 @@
 ###Open Source Drivers for TBS cards
-**Status - 09 Dec 2014**
+**Status - 01 Jan 2015**
 
 Latest updates:
+
+- Merged the latest official media tree.
+
+***
 - Updated to the latest official media_tree
 - Updated TBS Qbox2CI(5980) status = Working
 
