@@ -1,8 +1,10 @@
 ###Open Source Drivers for TBS cards
-**Status - 01 Jan 2015**
+**Status - 16 Jan 2015**
 
 Latest updates:
+- Added support for TBS6923 (testers needed).
 
+***
 - Merged the latest official media tree.
 
 ***
@@ -30,6 +32,7 @@ Latest updates:
     <tr> <td>TBS6284</td><td>saa7160 rev02</td><td>Working</td><td>SAA7160</td><td>4xCXD2820r<br>4xTDA18212</td> </tr>
     <tr> <td>TBS6285</td><td>saa7160 rev02</td><td>Working</td><td>SAA7160</td><td>4xSi2168-(A20/B40)<br>4xSi2158</td> </tr>
     <tr> <td>TBS6922</td><td>All?</td><td>Working</td><td>SAA7160</td><td>TAS2100<br>AV201x</td> </tr>
+    <tr> <td>TBS6923</td><td>All?</td><td>Need testing</td><td>SAA7160</td><td>TAS2101<br>AV201x</td> </tr>
     <tr> <td>TBS6925</td><td>All?</td><td>Working</td><td>SAA7160</td><td>STV0900AAC<br>STB6100</td> </tr>
     <tr> <td>TBS6980</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117<br>CX24132</td> </tr>
     <tr> <td>TBS6981</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117<br>CX24132</td> </tr>
