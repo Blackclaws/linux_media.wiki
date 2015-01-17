@@ -3,6 +3,7 @@
 
 Latest updates:
 - Added support for TBS6923 (testers needed).
+- Many issues have been opened due to compilation fails. Before opening an issue reporting that kind of error first try to build the official media tree (http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers) and if you get the same error you should report it to the linux media mailing list (linux-media@vger.kernel.org).
 
 ***
 - Merged the latest official media tree.
