@@ -1,7 +1,11 @@
 ###Open Source Drivers for TBS cards
-**Status - 16 Jan 2015**
+**Status - 20 Jan 2015**
 
 Latest updates:
+- Added a clone of media_build repo that should always build with this tree: https://github.com/ljalves/media_build
+- TBS6923 reported to be working.
+
+***
 - Added support for TBS6923 (testers needed).
 - Many issues have been opened due to compilation fails. Before opening an issue reporting that kind of error first try to build the official media tree (http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers) and if you get the same error you should report it to the linux media mailing list (linux-media@vger.kernel.org).
 
@@ -33,7 +37,7 @@ Latest updates:
     <tr> <td>TBS6284</td><td>saa7160 rev02</td><td>Working</td><td>SAA7160</td><td>4xCXD2820r<br>4xTDA18212</td> </tr>
     <tr> <td>TBS6285</td><td>saa7160 rev02</td><td>Working</td><td>SAA7160</td><td>4xSi2168-(A20/B40)<br>4xSi2158</td> </tr>
     <tr> <td>TBS6922</td><td>All?</td><td>Working</td><td>SAA7160</td><td>TAS2100<br>AV201x</td> </tr>
-    <tr> <td>TBS6923</td><td>All?</td><td>Need testing</td><td>SAA7160</td><td>TAS2101<br>AV201x</td> </tr>
+    <tr> <td>TBS6923</td><td>All?</td><td>Working</td><td>SAA7160</td><td>TAS2101<br>AV201x</td> </tr>
     <tr> <td>TBS6925</td><td>All?</td><td>Working</td><td>SAA7160</td><td>STV0900AAC<br>STB6100</td> </tr>
     <tr> <td>TBS6980</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117<br>CX24132</td> </tr>
     <tr> <td>TBS6981</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117<br>CX24132</td> </tr>
