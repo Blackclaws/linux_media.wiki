@@ -3,7 +3,7 @@
 
 Latest updates:
 - Added a clone of media_build repo that should always build with this tree: https://github.com/ljalves/media_build
-- TBS6923 reported to be working.
+- TBS6923 reported to be working (thanks Matthew).
 
 ***
 - Added support for TBS6923 (testers needed).
