@@ -2,7 +2,7 @@
 
 [source,shell]
 ----
-git clone git://linuxtv.org/media_build.git
+git clone https://github.com/ljalves/media_build.git
 git clone --depth=1 https://github.com/ljalves/linux_media.git -b latest ./media
 cd media_build
 make dir DIR=../media
