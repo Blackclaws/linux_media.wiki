@@ -1,7 +1,11 @@
 ###Open Source Drivers for TBS cards
-**Status - 20 Jan 2015**
+**Status - 28 Jan 2015**
 
 Latest updates:
+- Merged latest official media tree.
+- media_build repo updated.
+
+***
 - Added a clone of media_build repo that should always build with this tree: https://github.com/ljalves/media_build
 - TBS6923 reported to be working (thanks Matthew).
 
@@ -10,14 +14,6 @@ Latest updates:
 - Many issues have been opened due to compilation fails. Before opening an issue reporting that kind of error first try to build the official media tree (http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers) and if you get the same error you should report it to the linux media mailing list (linux-media@vger.kernel.org).
 
 ***
-- Merged the latest official media tree.
-
-***
-- Updated to the latest official media_tree
-- Updated TBS Qbox2CI(5980) status = Working
-
-***
-
 - In consideration to the very small number (3) of people that keep supporting me on this project, I've merged the latest official media tree. Due to changes that the tda18212 driver suffered, some cards need to be re-tested again (I might have screwed something on the driver conversion). Affected cards:
  * TBS6284
  * TBS6280
