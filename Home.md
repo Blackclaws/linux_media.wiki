@@ -1,7 +1,12 @@
 ###Open Source Drivers for TBS cards
-**Status - 28 Jan 2015**
+**Status - 29 Jan 2015**
 
 Latest updates:
+- Added TBS6991 and TBS6991SE (needs testing - no CI support)
+- If you are going to test TBS6991 (non SE) please read [THIS](https://github.com/ljalves/linux_media/blob/latest/drivers/media/pci/saa716x/saa716x_budget.c#L2165)
+- If it doesn't work for you, try playing with TBS6991_TSMODE (0 or 1)
+
+***
 - Merged latest official media tree.
 - media_build repo updated.
 
