@@ -2,7 +2,7 @@
 **Status - 29 Jan 2015**
 
 Latest updates:
-- Added TBS6991 and TBS6991SE (needs testing - no CI support)
+- Added TBS6991 and TBS6991SE (needs testing - no CI support - i2c buses might be swapped)
 - If you are going to test TBS6991 (non SE) please read [THIS](https://github.com/ljalves/linux_media/blob/latest/drivers/media/pci/saa716x/saa716x_budget.c#L2165)
 - If it doesn't work for you, try playing with TBS6991_TSMODE (0 or 1)
 
@@ -46,6 +46,8 @@ Latest updates:
     <tr> <td>TBS6982SE</td><td>All?</td><td>Working</td><td>SAA7160ET</td><td>2xTAS2101<br>2xAV2012</td> </tr>
     <tr> <td>TBS6984</td><td>r14<br>r20</td><td>Working</td><td>SAA7160</td><td>2xCX24117<br>2xCX24132</td> </tr>
     <tr> <td>TBS6985</td><td>All?</td><td>Working</td><td>SAA7160</td><td>4xTAS2101<br>4xAV2012</td> </tr>
+    <tr> <td>TBS6991</td><td>All?</td><td>Testing needed (i2c buses might be swapped)</td><td>SAA7160</td><td>4xTAS2101<br>2xAV2012</td> </tr>
+    <tr> <td>TBS6991SE</td><td>All?</td><td>Testing needed (i2c buses might be swapped)</td><td>SAA7160</td><td>4xTAS2101<br>2xAV2012</td> </tr>
 </table>
 <br>
 <br>
