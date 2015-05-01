@@ -1,7 +1,8 @@
 ###Open Source Drivers for TBS cards
-**Status - 25 Apr 2015**
+**Status - 1 May 2015**
 
 Latest updates:
+- Added TBS5922SE (thanks @beam)
 - Merged latest official media tree.
 - media_build repo updated.
 
