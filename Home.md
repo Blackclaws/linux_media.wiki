@@ -1,10 +1,14 @@
 ###Open Source Drivers for TBS cards
-**Status - 5 Jun 2016**
+**Status - 7 Jun 2016**
 
 Latest updates:
-- Merged latest official media tree.
-- media_build repo updated.
-- New card support to come very soon!
+- Merged latest official media tree
+- Added support for TBS6205 and TBS6904
+
+Previous news:
+- Merged latest official media tree
+- media_build repo updated
+- New card support to come very soon
  
 
 
