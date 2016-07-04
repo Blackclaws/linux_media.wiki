@@ -36,7 +36,7 @@ Thanks to Luis help, now TBS has the first version of Linux Open Source driver. 
 `mkdir -p v4l/drx39xyj`  
 `cp v4l/drx39xxj.h v4l/drx39xyj/ `  
 
-4.Can not find the 6909 firmware
+4.Can not find the 6909 firmware  
 `wget http://www.tbsdtv.com/download/document/linux/dvb-fe-mxl5xx.fw`   
 `cp dvb-fe-mxl5xx.fw  /lib/firmware/`  
 
