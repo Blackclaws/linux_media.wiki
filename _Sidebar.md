@@ -1,3 +1,3 @@
 # TBS News
 
-TBS latest News and new product you can find here [http://www.tbsiptv.com/](http://www.tbsiptv.com/)
+TBS latest News and new product you can find here [http://www.tbsdtv.com/](http://www.tbsdtv.com/)
