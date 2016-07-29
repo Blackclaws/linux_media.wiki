@@ -1,54 +1,97 @@
-###Open Source Drivers for TBS cards
-**Status - 14 Jun 2016**
-
-Latest updates:
-- Added support for TBS6910 and TBS6909
-
-Previous news:
-- Added support for TBS6205 and TBS6904
-
-
+Thanks to Luis help, now TBS has the first version of Linux Open Source driver. Welcome you to download for testing. If there is any question, you can send email to our support#tbsdtv.com . Your comments and advice will be highly appreciated.
 
 **Currently supported cards:**
-<br>
-**PCIe**
 <table>
-    <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>PCIe bridge</th><th>Demod<br>Tuner</th> </tr>
-    <tr> <td>TBS6280</td><td>saa7160 rev03</td><td>Working</td><td>SAA7160</td><td>2xCXD2820r<br>2xTDA18212</td> </tr>
-    <tr> <td>TBS6281</td><td>saa7160 rev03</td><td>Working</td><td>SAA7160</td><td>2xSi2168-(A20/B40)<br>2xSi2158</td> </tr>
-    <tr> <td>TBS6284</td><td>saa7160 rev02</td><td>Working</td><td>SAA7160</td><td>4xCXD2820r<br>4xTDA18212</td> </tr>
-    <tr> <td>TBS6285</td><td>saa7160 rev02</td><td>Working</td><td>SAA7160</td><td>4xSi2168-(A20/B40)<br>4xSi2158</td> </tr>
-    <tr> <td>TBS6922</td><td>All?</td><td>Working</td><td>SAA7160</td><td>TAS2100<br>AV201x</td> </tr>
-    <tr> <td>TBS6923</td><td>All?</td><td>Working</td><td>SAA7160</td><td>TAS2101<br>AV201x</td> </tr>
-    <tr> <td>TBS6925</td><td>All?</td><td>Working</td><td>SAA7160</td><td>STV0900AAC<br>STB6100</td> </tr>
-    <tr> <td>TBS6980</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117<br>CX24132</td> </tr>
-    <tr> <td>TBS6981</td><td>All?</td><td>Working / in kernel</td><td>CX23885</td><td>CX24117<br>CX24132</td> </tr>
-    <tr> <td>TBS6982</td><td>All?</td><td>Working</td><td>SAA7160</td><td>2xTAS2101<br>2xAV2012</td> </tr>
-    <tr> <td>TBS6982SE</td><td>All?</td><td>Working</td><td>SAA7160ET</td><td>2xTAS2101<br>2xAV2012</td> </tr>
-    <tr> <td>TBS6984</td><td>r14<br>r20</td><td>Working</td><td>SAA7160</td><td>2xCX24117<br>2xCX24132</td> </tr>
-    <tr> <td>TBS6985</td><td>All?</td><td>Working</td><td>SAA7160</td><td>4xTAS2101<br>4xAV2012</td> </tr>
-    <tr> <td>TBS6991</td><td>All?</td><td>Testing needed (i2c buses might be swapped)</td><td>SAA7160</td><td>4xTAS2101<br>2xAV2012</td> </tr>
-    <tr> <td>TBS6991SE</td><td>All?</td><td>Testing needed (i2c buses might be swapped)</td><td>SAA7160</td><td>4xTAS2101<br>2xAV2012</td> </tr>
-</table>
-<br>
-<br>
-**USB**<br>
-(thanks to CrazyCat)
-<table>
-    <tr> <th>Card</th><th>HW rev.</th><th>Status</th><th>USB bridge</th><th>Demod<br>Tuner</th> </tr>
-    <tr> <td>TBS Qbox(5910)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
-    <tr> <td>TBS Qbox2(5920)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
-    <tr> <td>TBS Qbox22(5922)</td><td>All</td><td>Working</td><td>CY7C68013</td><td>TAS2100<br>AV201x</td> </tr>
-    <tr> <td>TBS 5922SE</td><td>All</td><td>Working</td><td>CY7C68013</td><td>TAS2101<br>AV201x</td> </tr>
-    <tr> <td>TBS QboxS2(5928)</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
-    <tr> <td>TBS Qbox2CI(5980)</td><td>All?</td><td>Working</td><td> </td><td> </td> </tr>
-    <tr> <td>TBS 5925</td><td>All?</td><td>Working</td><td> </td><td> </td> </tr>
-    <tr> <td>TBS 5880</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
-    <tr> <td>TBS 5280</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
-    <tr> <td>TBS 6220</td><td>All?</td><td>Added - testing needed</td><td> </td><td> </td> </tr>
+    <tr> <th>DVB-S/S2</th><th>Cards</th></tr>
+    <tr> <td>PCI-E</td><td> </td></tr>
+    <tr> <td> </td><td>TBS6922</td></tr>
+    <tr> <td> </td><td>TBS6922SE</td></tr>
+    <tr> <td> </td><td>TBS6902</td></tr>
+    <tr> <td> </td><td>TBS6980</td></tr>
+    <tr> <td> </td><td>TBS6981</td></tr>
+    <tr> <td> </td><td>TBS6982</td></tr>
+    <tr> <td> </td><td>TBS6983</td></tr>
+    <tr> <td> </td><td>TBS6984</td></tr>
+    <tr> <td> </td><td>TBS6985</td></tr>
+    <tr> <td> </td><td>TBS6904</td></tr>
+    <tr> <td> </td><td>TBS6905</td></tr>
+    <tr> <td> </td><td>TBS6908</td></tr>
+    <tr> <td> </td><td>TBS6909</td></tr>
+    <tr> <td> </td><td>TBS6991SE</td></tr>
+    <tr> <td> </td><td>TBS6910</td></tr>
+    <tr> <td>USB</td><td> </td></tr>
+    <tr> <td> </td><td>TBS5920</td></tr>
+    <tr> <td> </td><td>TBS5922</td></tr>
+    <tr> <td> </td><td>TBS5922SE</td></tr>
+    <tr> <td> </td><td>TBS5980</td></tr>
 </table>
 
-<br>
+<table>
+    <tr> <th>DVB-T/T2/C</th><th>Cards</th></tr>
+    <tr> <td>PCI-E</td><td> </td></tr>
+    <tr> <td> </td><td>TBS6280</td></tr>
+    <tr> <td> </td><td>TBS6281</td></tr>
+    <tr> <td> </td><td>TBS6281SE</td></tr>
+    <tr> <td> </td><td>TBS6284</td></tr>
+    <tr> <td> </td><td>TBS6285</td></tr>
+    <tr> <td> </td><td>TBS6290SE</td></tr>
+    <tr> <td> </td><td>TBS6205</td></tr>
+    <tr> <td>USB</td><td> </td></tr>
+    <tr> <td> </td><td>TBS5880</td></tr>
+    <tr> <td> </td><td>TBS5280</td></tr>
+</table>
+
+<table>
+    <tr> <th>Multi-Standard</th><th>Cards</th></tr>
+    <tr> <td>PCI-E</td><td> </td></tr>
+    <tr> <td> </td><td>TBS6522</td></tr>
+    <tr> <td> </td><td>TBS6528</td></tr>
+    <tr> <td> </td><td>TBS6590</td></tr>
+    <tr> <td>USB</td><td> </td></tr>
+    <tr> <td> </td><td>TBS5520</td></tr>
+</table>
+
+
+### **Downloading and building**
+
+`git clone https://github.com/tbsdtv/media_build.git`  
+`git clone --depth=1 https://github.com/tbsdtv/linux_media.git -b latest ./media`  
+`cd media_build`  
+`make dir DIR=../media`  
+`make distclean`  
+`make -j4`  
+`make install`  
+`restart`  
+
+### **Upgrading sources and re-installing**
+`~ $ cd media`  
+`~/media $ git remote update`  
+`~/media $ git pull`  
+`~/media $ cd ../media_build`  
+`~/media_build $ git remote update`  
+`~/media_build $ git pull`  
+`~/media_build $ make`  
+`~/media_build $ sudo make install`  
+`(now you can reboot or unload/reload modules manually:)`  
+`~/media_build $ sudo make rmmod`  
+`~/media_build $ sudo modprobe ...`  
+
+
+
+### **FAQ:**
+1./bin/sh: 1: lsdiff: not found  
+`sudo apt-get install patchutils`  
+
+2.you may need to install the Proc::ProcessTable module  
+`sudo apt-get install libproc-processtable-perl`  
+
+3.fatal error: drx39xyj/drx39xxj.h: No such file or directory  
+`mkdir -p v4l/drx39xyj`  
+`cp v4l/drx39xxj.h v4l/drx39xyj/ `  
+
+4.Can not find the 6909 firmware  
+`wget http://www.tbsdtv.com/download/document/linux/dvb-fe-mxl5xx.fw`   
+`cp dvb-fe-mxl5xx.fw  /lib/firmware/` 
 
 
 
