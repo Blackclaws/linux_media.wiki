@@ -1,7 +1,58 @@
 Thanks to Luis help, now TBS has the first version of Linux Open Source driver. Welcome you to download for testing. If there is any question, you can send email to our support#tbsdtv.com . Your comments and advice will be highly appreciated.
 
-### **Downloading and building**
+**Currently supported cards:**
+<table>
+    <tr> <th>DVB-S/S2</th><th>Cards</th></tr>
+    <tr> <td>PCI-E</td><td> </td></tr>
+    <tr> <td> </td><td>TBS6922</td></tr>
+    <tr> <td> </td><td>TBS6922SE</td></tr>
+    <tr> <td> </td><td>TBS6902</td></tr>
+    <tr> <td> </td><td>TBS6980</td></tr>
+    <tr> <td> </td><td>TBS6981</td></tr>
+    <tr> <td> </td><td>TBS6982</td></tr>
+    <tr> <td> </td><td>TBS6983</td></tr>
+    <tr> <td> </td><td>TBS6984</td></tr>
+    <tr> <td> </td><td>TBS6985</td></tr>
+    <tr> <td> </td><td>TBS6904</td></tr>
+    <tr> <td> </td><td>TBS6905</td></tr>
+    <tr> <td> </td><td>TBS6908</td></tr>
+    <tr> <td> </td><td>TBS6909</td></tr>
+    <tr> <td> </td><td>TBS6991SE</td></tr>
+    <tr> <td> </td><td>TBS6910</td></tr>
+    <tr> <td>USB</td><td> </td></tr>
+    <tr> <td> </td><td>TBS5920</td></tr>
+    <tr> <td> </td><td>TBS5922</td></tr>
+    <tr> <td> </td><td>TBS5922SE</td></tr>
+    <tr> <td> </td><td>TBS5980</td></tr>
+</table>
 
+<table>
+    <tr> <th>DVB-T/T2/C</th><th>Cards</th></tr>
+    <tr> <td>PCI-E</td><td> </td></tr>
+    <tr> <td> </td><td>TBS6280</td></tr>
+    <tr> <td> </td><td>TBS6281</td></tr>
+    <tr> <td> </td><td>TBS6281SE</td></tr>
+    <tr> <td> </td><td>TBS6284</td></tr>
+    <tr> <td> </td><td>TBS6285</td></tr>
+    <tr> <td> </td><td>TBS6290SE</td></tr>
+    <tr> <td> </td><td>TBS6205</td></tr>
+    <tr> <td>USB</td><td> </td></tr>
+    <tr> <td> </td><td>TBS5880</td></tr>
+    <tr> <td> </td><td>TBS5280</td></tr>
+</table>
+
+<table>
+    <tr> <th>Multi-Standard</th><th>Cards</th></tr>
+    <tr> <td>PCI-E</td><td> </td></tr>
+    <tr> <td> </td><td>TBS6522</td></tr>
+    <tr> <td> </td><td>TBS6528</td></tr>
+    <tr> <td> </td><td>TBS6590</td></tr>
+    <tr> <td>USB</td><td> </td></tr>
+    <tr> <td> </td><td>TBS5520</td></tr>
+</table>
+
+
+### **Downloading and building**
 
 `git clone https://github.com/tbsdtv/media_build.git`  
 `git clone --depth=1 https://github.com/tbsdtv/linux_media.git -b latest ./media`  
@@ -24,6 +75,8 @@ Thanks to Luis help, now TBS has the first version of Linux Open Source driver. 
 `(now you can reboot or unload/reload modules manually:)`  
 `~/media_build $ sudo make rmmod`  
 `~/media_build $ sudo modprobe ...`  
+
+
 
 ### **FAQ:**
 1./bin/sh: 1: lsdiff: not found  
