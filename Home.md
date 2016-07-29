@@ -47,8 +47,6 @@ Thanks to Luis help, now TBS has the first version of Linux Open Source driver. 
     <tr> <td> </td><td>TBS6522</td></tr>
     <tr> <td> </td><td>TBS6528</td></tr>
     <tr> <td> </td><td>TBS6590</td></tr>
-    <tr> <td>USB</td><td> </td></tr>
-    <tr> <td> </td><td>TBS5520</td></tr>
 </table>
 
 
