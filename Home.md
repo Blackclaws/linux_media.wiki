@@ -1,4 +1,4 @@
-Thanks to Luis help, now TBS has the first version of Linux Open Source driver. Welcome you to download for testing. If there is any question, you can send email to our support#tbsdtv.com . Your comments and advice will be highly appreciated.
+If there is any question, you can send email to our support#tbsdtv.com . Your comments and advice will be highly appreciated.
 
 **Currently supported cards:**
 <table>
