@@ -11,6 +11,10 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 `make install`  
 `restart`  
 
+Firmware:
+`wget http://www.tbsdtv.com/download/document/linux/tbs-tuner-firmwares_v1.0.tar.bz2`
+`tar jxvf tbs-tuner-firmwares_v1.0.tar.bz2 -C /lib/firmware/`
+
 ### **Upgrading sources and re-installing**
 `~ $ cd media`  
 `~/media $ git remote update`  
