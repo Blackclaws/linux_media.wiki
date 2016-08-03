@@ -1,5 +1,29 @@
 If there is any question, please send email to our support#tbsdtv.com . Your comments and advice will be highly appreciated.
 
+### **Downloading and building**
+
+`git clone https://github.com/tbsdtv/media_build.git`  
+`git clone --depth=1 https://github.com/tbsdtv/linux_media.git -b latest ./media`  
+`cd media_build`  
+`make dir DIR=../media`  
+`make distclean`  
+`make -j4`  
+`make install`  
+`restart`  
+
+### **Upgrading sources and re-installing**
+`~ $ cd media`  
+`~/media $ git remote update`  
+`~/media $ git pull`  
+`~/media $ cd ../media_build`  
+`~/media_build $ git remote update`  
+`~/media_build $ git pull`  
+`~/media_build $ make`  
+`~/media_build $ sudo make install`  
+`(now you can reboot or unload/reload modules manually:)`  
+`~/media_build $ sudo make rmmod`  
+`~/media_build $ sudo modprobe ...` 
+
 **Currently supported cards:**
 <table>
     <tr> <th>DVB-S/S2</th><th>Cards</th></tr>
@@ -50,29 +74,7 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 </table>
 
 
-### **Downloading and building**
-
-`git clone https://github.com/tbsdtv/media_build.git`  
-`git clone --depth=1 https://github.com/tbsdtv/linux_media.git -b latest ./media`  
-`cd media_build`  
-`make dir DIR=../media`  
-`make distclean`  
-`make -j4`  
-`make install`  
-`restart`  
-
-### **Upgrading sources and re-installing**
-`~ $ cd media`  
-`~/media $ git remote update`  
-`~/media $ git pull`  
-`~/media $ cd ../media_build`  
-`~/media_build $ git remote update`  
-`~/media_build $ git pull`  
-`~/media_build $ make`  
-`~/media_build $ sudo make install`  
-`(now you can reboot or unload/reload modules manually:)`  
-`~/media_build $ sudo make rmmod`  
-`~/media_build $ sudo modprobe ...`  
+ 
 
 
 
