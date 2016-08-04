@@ -97,6 +97,8 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 `wget http://www.tbsdtv.com/download/document/linux/dvb-fe-mxl5xx.fw`   
 `cp dvb-fe-mxl5xx.fw  /lib/firmware/` 
 
+5.If you find module load errors like "module has wrong symbol version" means that there still are old modules from your previous media tree installation (usually duplicated modules in two different places).  
+` sudo rm -rf /lib/modules/`uname -r`/kernel/drivers/media/*`
 
 
 Please refer to LinuxTV wiki page for more info about the build process:
