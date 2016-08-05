@@ -100,6 +100,11 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 5.If you find module load errors like "module has wrong symbol version" means that there still are old modules from your previous media tree installation (usually duplicated modules in two different places).  
 ` sudo rm -rf /lib/modules/``uname -r``/kernel/drivers/media/*`
 
+6.Cannot use CONFIG_CC_STACKPROTECTOR_STRONG: -fstack-protector-strong not supported by compiler  
+`sudo add-apt-repository ppa:ubuntu-toolchain-r/test`  
+`sudo apt-get update`  
+`sudo apt-get install gcc-4.9 g++-4.9`  
+
 
 Please refer to LinuxTV wiki page for more info about the build process:
 [LinuxTV Wiki](http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers)
