@@ -72,7 +72,7 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
     <tr> <td> </td><td>TBS5880</td></tr>
     <tr> <td> </td><td>TBS5881</td></tr>
     <tr> <td> </td><td>TBS5280</td></tr>
-x</table>
+</table>
 
 <table>
     <tr> <th>Multi-Standard</th><th>Cards</th></tr>
