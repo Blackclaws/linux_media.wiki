@@ -51,12 +51,15 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
     <tr> <td> </td><td>TBS5920</td></tr>
     <tr> <td> </td><td>TBS5922</td></tr>
     <tr> <td> </td><td>TBS5922SE</td></tr>
+    <tr> <td> </td><td>TBS5925</td></tr>
     <tr> <td> </td><td>TBS5980</td></tr>
 </table>
 
 <table>
     <tr> <th>DVB-T/T2/C</th><th>Cards</th></tr>
     <tr> <td>PCI-E</td><td> </td></tr>
+    <tr> <td> </td><td>TBS6220</td></tr>
+    <tr> <td> </td><td>TBS6221</td></tr>
     <tr> <td> </td><td>TBS6280</td></tr>
     <tr> <td> </td><td>TBS6281</td></tr>
     <tr> <td> </td><td>TBS6281SE</td></tr>
@@ -65,9 +68,11 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
     <tr> <td> </td><td>TBS6290SE</td></tr>
     <tr> <td> </td><td>TBS6205</td></tr>
     <tr> <td>USB</td><td> </td></tr>
+    <tr> <td> </td><td>TBS5220</td></tr> 
     <tr> <td> </td><td>TBS5880</td></tr>
+    <tr> <td> </td><td>TBS5881</td></tr>
     <tr> <td> </td><td>TBS5280</td></tr>
-</table>
+x</table>
 
 <table>
     <tr> <th>Multi-Standard</th><th>Cards</th></tr>
