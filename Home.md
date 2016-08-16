@@ -53,6 +53,8 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
     <tr> <td> </td><td>TBS5922SE</td></tr>
     <tr> <td> </td><td>TBS5925</td></tr>
     <tr> <td> </td><td>TBS5980</td></tr>
+    <tr> <td>PCI</td><td> </td></tr>
+    <tr> <td> </td><td>TBS8922</td></tr>
 </table>
 
 <table>
@@ -72,6 +74,12 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
     <tr> <td> </td><td>TBS5880</td></tr>
     <tr> <td> </td><td>TBS5881</td></tr>
     <tr> <td> </td><td>TBS5280</td></tr>
+</table>
+
+<table>
+    <tr> <th>ATSC</th><th>Cards</th></tr>
+    <tr> <td>PCI-E</td><td> </td></tr>
+    <tr> <td> </td><td>TBS6704</td></tr>
 </table>
 
 <table>
