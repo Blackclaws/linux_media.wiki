@@ -53,6 +53,7 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
     <tr> <td> </td><td>TBS5922SE</td></tr>
     <tr> <td> </td><td>TBS5925</td></tr>
     <tr> <td> </td><td>TBS5980</td></tr>
+    <tr> <td> </td><td>TBS5990</td></tr>
     <tr> <td>PCI</td><td> </td></tr>
     <tr> <td> </td><td>TBS8922</td></tr>
 </table>
@@ -74,6 +75,7 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
     <tr> <td> </td><td>TBS5880</td></tr>
     <tr> <td> </td><td>TBS5881</td></tr>
     <tr> <td> </td><td>TBS5280</td></tr>
+    <tr> <td> </td><td>TBS5281</td></tr>
 </table>
 
 <table>
