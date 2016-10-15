@@ -9,7 +9,7 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 `make distclean`  
 `make -j4`  
 `make install`  
-`restart`  
+`reboot`  
 
 ### **Firmware**
 `wget http://www.tbsdtv.com/download/document/linux/tbs-tuner-firmwares_v1.0.tar.bz2`  
@@ -25,7 +25,7 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 `~/media_build $ make`  
 `~/media_build $ sudo make install`  
 `(now you can reboot or unload/reload modules manually:)`  
-`~/media_build $ sudo restart`  
+`~/media_build $ sudo reboot`  
 
 **Currently supported cards:**
 <table>
