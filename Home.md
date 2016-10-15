@@ -25,8 +25,7 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 `~/media_build $ make`  
 `~/media_build $ sudo make install`  
 `(now you can reboot or unload/reload modules manually:)`  
-`~/media_build $ sudo make rmmod`  
-`~/media_build $ sudo modprobe ...` 
+`~/media_build $ sudo restart`  
 
 **Currently supported cards:**
 <table>
