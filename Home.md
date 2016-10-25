@@ -71,6 +71,8 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
     <tr> <td> </td><td>TBS6290SE</td></tr>
     <tr> <td> </td><td>TBS6205</td></tr>
     <tr> <td> </td><td>TBS6209</td></tr>
+    <tr> <td>Mini PCI-E</td><td> </td></tr>
+    <tr> <td> </td><td>TBS7220</td></tr>
     <tr> <td>USB</td><td> </td></tr>
     <tr> <td> </td><td>TBS5220</td></tr> 
     <tr> <td> </td><td>TBS5880</td></tr>
