@@ -125,6 +125,8 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 ·sudo rm /usr/bin/gcc`  
 `sudo ln -s /usr/bin/gcc-4.9 /usr/bin/gcc` 
 
+7.make[2]: gcc: Command not found
+`sudo apt-get install gcc`  
 
 Please refer to LinuxTV wiki page for more info about the build process:
 [LinuxTV Wiki](http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers)
