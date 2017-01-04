@@ -145,13 +145,13 @@ For CentOS 7 please try like this :
 `#yum -y install patch`
 
 4.
-`#wget https://sourceforge.net/projects/moiproamd/files/Files/Digest-SHA-5.93.tar.gz/download`
+`#wget https://sourceforge.net/projects/moiproamd/files/Files/Digest-SHA-5.93.tar.gz/download -O Digest-SHA-5.93.tar.gz`
 `#tar xvf   Digest-SHA-5.95.tar.gz`
 `#perl Makefile.PL`
 `#make && make install`
 
 5.
-`#wget https://sourceforge.net/projects/moiproamd/files/Files/perl-proc-processtable-master.zip/download`
+`#wget https://sourceforge.net/projects/moiproamd/files/Files/perl-proc-processtable-master.zip/download -O perl-proc-processtable-master.zip`
 `#unzip perl-proc-processtable-master.zip`
 `#perl Makefile.PL`
 `#make && make install`
