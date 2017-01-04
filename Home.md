@@ -123,11 +123,42 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 `sudo add-apt-repository ppa:ubuntu-toolchain-r/test`  
 `sudo apt-get update`  
 `sudo apt-get install gcc-4.9 g++-4.9`  
-·sudo rm /usr/bin/gcc`  
+`sudo rm /usr/bin/gcc`  
 `sudo ln -s /usr/bin/gcc-4.9 /usr/bin/gcc` 
 
 7.make[2]: gcc: Command not found
 `sudo apt-get install gcc`  
+
+For CentOS 7 please try like this :
+1.update to new kernel
+`#rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org`
+`#rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-2.el7.elrepo.noarch.rpm`
+`#yum --enablerepo=elrepo-kernel install kernel-lt-devel kernel-lt -y`
+`#grub2-set-default 0`
+
+2.
+`#reboot`
+
+3.
+`#yum -y install perl-devel perl-ExtUtils-CBuilder perl-ExtUtils-MakeMaker`
+`#yum -y install patchutils`
+`#yum -y install patch`
+
+4.
+`#wget https://sourceforge.net/projects/moiproamd/files/Files/Digest-SHA-5.93.tar.gz/download`
+`#tar xvf   Digest-SHA-5.95.tar.gz`
+`#perl Makefile.PL`
+`#make && make install`
+
+5.
+`#wget https://sourceforge.net/projects/moiproamd/files/Files/perl-proc-processtable-master.zip/download`
+`#unzip perl-proc-processtable-master.zip`
+`#perl Makefile.PL`
+`#make && make install`
+
+6.
+Then start install the driver.
+
 
 Please refer to LinuxTV wiki page for more info about the build process:
 [LinuxTV Wiki](http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers)
