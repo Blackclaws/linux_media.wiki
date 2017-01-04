@@ -129,34 +129,34 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 7.make[2]: gcc: Command not found
 `sudo apt-get install gcc`  
 
-For CentOS 7 please try like this :
-1.update to new kernel
+###For CentOS 7 please try like this :  
+1.update to new kernel  
 `#rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org`
 `#rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-2.el7.elrepo.noarch.rpm`
 `#yum --enablerepo=elrepo-kernel install kernel-lt-devel kernel-lt -y`
 `#grub2-set-default 0`
 
-2.
+2.  
 `#reboot`
 
-3.
+3.  
 `#yum -y install perl-devel perl-ExtUtils-CBuilder perl-ExtUtils-MakeMaker`
 `#yum -y install patchutils`
 `#yum -y install patch`
 
-4.
+4.  
 `#wget https://sourceforge.net/projects/moiproamd/files/Files/Digest-SHA-5.93.tar.gz/download -O Digest-SHA-5.93.tar.gz`
 `#tar xvf   Digest-SHA-5.95.tar.gz`
 `#perl Makefile.PL`
 `#make && make install`
 
-5.
+5.  
 `#wget https://sourceforge.net/projects/moiproamd/files/Files/perl-proc-processtable-master.zip/download -O perl-proc-processtable-master.zip`
 `#unzip perl-proc-processtable-master.zip`
 `#perl Makefile.PL`
 `#make && make install`
 
-6.
+6.  
 Then start install the driver.
 
 
