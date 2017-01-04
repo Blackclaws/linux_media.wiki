@@ -129,12 +129,12 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 7.make[2]: gcc: Command not found
 `sudo apt-get install gcc`  
 
-**For CentOS 7 please try like this :**  
+###**For CentOS 7 please try like this :**  
 1.update to new kernel  
 `#rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org`  
 `#rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-2.el7.elrepo.noarch.rpm`  
 `#yum --enablerepo=elrepo-kernel install kernel-lt-devel kernel-lt -y`  
-`#grub2-set-default 0`
+`#grub2-set-default 0`  
 
 2.  
 `#reboot`  
