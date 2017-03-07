@@ -94,6 +94,9 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
     <tr> <td> </td><td>TBS6522</td></tr>
     <tr> <td> </td><td>TBS6528</td></tr>
     <tr> <td> </td><td>TBS6590</td></tr>
+    <tr> <td>USB</td><td> </td></tr>
+    <tr> <td> </td><td>TBS5520</td></tr>
+    <tr> <td> </td><td>TBS5520se</td></tr>
 </table>
 
 
