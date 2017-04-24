@@ -29,12 +29,12 @@ If there is any question, please send email to our support#tbsdtv.com . Your com
 
 **Currently supported cards:**
 <table>
-    <tr> <th>ASI Capture</th><th>Cards</th></tr>
+    <tr> <th>ASI</th><th>Cards</th></tr>
     <tr> <td> </td><td>TBS690A</td></tr>
 </table>
 
 <table>
-    <tr> <th>HDMI Capture</th><th>Cards</th></tr>
+    <tr> <th>HDMI</th><th>Cards</th></tr>
     <tr> <td> </td><td>TBS6301</td></tr>
 </table>
 
